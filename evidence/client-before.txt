@@ -1,0 +1,10 @@
+  File "install/lab_nodes/lib/lab_nodes/count_client", line 63, in main
+    node = CounterClient(args.cancel)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "install/lab_nodes/lib/lab_nodes/count_client", line 19, in __init__
+    self.handle = None
+    ^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 337, in handle
+    raise AttributeError('handle cannot be modified after node creation')
+AttributeError: handle cannot be modified after node creation
+[ros2run]: Process exited with failure 1

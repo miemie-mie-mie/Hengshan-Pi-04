@@ -1,0 +1,7 @@
+target=10 ACCEPTED
+current_count=1
+current_count=2
+current_count=3
+Requesting cancellation
+Cancel accepted=True
+CANCELED final_count=3

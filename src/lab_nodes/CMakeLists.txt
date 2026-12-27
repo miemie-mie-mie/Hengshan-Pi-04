@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.8)
+project(lab_nodes)
+find_package(ament_cmake REQUIRED)
+foreach(node numbers_pub sum_sub count_server count_client)
+  install(PROGRAMS scripts/${node}.py DESTINATION lib/${PROJECT_NAME} RENAME ${node})
+endforeach()
+ament_package()

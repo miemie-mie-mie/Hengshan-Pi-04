@@ -1,0 +1,7 @@
+target=5 ACCEPTED
+current_count=1
+current_count=2
+current_count=3
+current_count=4
+current_count=5
+SUCCEEDED final_count=5
